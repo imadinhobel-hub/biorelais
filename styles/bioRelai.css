@@ -1,0 +1,939 @@
+@CHARSET "ISO-8859-1";
+
+
+
+
+#conteneurVisiteurs , #conteneurAdherent {
+	margin-left: auto;
+	margin-right: auto;
+	width: 1500px;
+	height: 1000px;
+}
+
+header {
+  background-image: url("../images/bioRelai.png");
+  background-size: 1500px;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 400px;
+  position: relative;
+}
+
+nav .btnConnexion, .btnDeconnexion{
+	font-size: 30px;
+	font-family: helvetica;
+	position: absolute;
+    bottom: 0px;
+  	right: 10px;
+}
+
+.btnConnexion ul , .btnDeconnexion ul{
+	display: block;
+	list-style-type: none;
+}
+
+.btnConnexion li ,  .btnDeconnexion li{
+	display: inline-block;
+}
+
+.btnConnexion li a , .btnDeconnexion li a{
+	display: table-cell;
+	color: #ffffff;
+  	font-weight: bold;
+  	text-decoration: none;
+  	width: 200px;
+  	height: 60px;
+  	vertical-align: middle;
+  	text-align: center;
+  	background-color: #708c29;
+}
+
+.producteurs {
+	width: 1400px;
+	margin-left: auto;
+	margin-right: auto;
+	font-family: Helvetica; 
+}
+
+.producteurs .titreListe {
+	font-size: 50px;
+	margin-bottom: 30px;
+}
+
+.producteurs .item {
+	margin-top: 20px;
+	font-size: 20px
+}
+
+
+.producteurs .item .photo{
+	display: inline-block;
+	width: 300px;
+	text-align: center;
+}
+
+.producteurs .item .texte{
+	display: inline-block;
+	width: 1050px;
+}
+
+.producteurs .item .texte .titre{
+	font-size: 30px;
+	Font-Weight: Bold;
+}
+
+.producteurs .item .texte .titre span{
+	padding-right: 20px; 
+}
+
+.producteurs .item .texte .descriptif{
+	text-align: justify;
+	padding-top: 30px;
+	
+}
+
+.producteurs .item .texte .produitsProposes{
+	margin-top: 20px;
+	text-align: right;	
+	Font-Weight: Bold;
+}
+
+.hidden {
+   display: none;
+}
+
+
+.producteurs .item .btnProduits {
+   color: #ffffff;
+   background-color: #beb91d;
+   height: 40px;
+   font-size: 20px;
+   Font-Weight: Bold;
+}
+
+
+/*
+Formulaire de connexion
+*/
+
+.formulaireConnexion , .formulaireInscription{
+	
+	width: 600px;
+	border: solid black 2px;
+	margin-left: auto;
+	margin-right: auto;
+	font-size: 25px;
+	font-family: helvetica;
+	padding-left: 20px;
+	padding-right: 20px;
+	color: gray;
+}
+
+.formulaireConnexion h1 , .formulaireInscription h1{
+	color: black;
+}
+
+
+.formulaireConnexion .ligne , .formulaireInscription .ligne {
+	margin-top: 5px;
+	margin-bottom: 5px;
+}
+
+.formulaireConnexion input[type='text'] , .formulaireConnexion input[type='password']  , .formulaireInscription input[type='text'] , .formulaireInscription input[type='password'] {
+	width: 100%;
+	height: 40px;
+	font-size: 25px;
+	font-family: helvetica;
+}
+
+.formulaireConnexion input[type='submit'] , .formulaireInscription input[type='submit']{
+	width: 100%;
+	height: 60px;
+	font-size: 25px;
+	font-family: helvetica;
+	background-color: #beb91d;
+	font-weight: bold;
+	margin-top: 30px
+}
+
+
+
+.demandeInscription{
+	display: inline-block;;
+	padding: 0px	
+	width: 50%;
+}
+
+.demandeInscription ul{
+	display: inline-block;
+	list-style-type: none;
+}
+
+
+
+.demandeInscription li{
+	display: inline-block;	
+}
+
+
+.demandeInscription li a{
+  	font-weight: bold;
+  	text-decoration: none;
+  	color: gray;
+}
+
+
+.fermerConnexion{
+	display: inline-block;;
+	list-style-type: none;
+	width: 50%;	
+	text-align: right;
+}
+
+
+.fermerConnexion ul{
+	display: inline-block;;
+	list-style-type: none;
+}
+
+
+.fermerConnexion li{
+	display: inline-block;
+}
+
+
+.fermerConnexion img{
+	width: 40px;
+}
+
+.menuBioRelai{
+	font-size: 25px;
+	font-family: helvetica;
+	position: absolute;
+    bottom: 0px;
+  	right: 10px;
+}
+
+
+.menuBioRelai ul {
+	display: table;
+	border-collapse: separate;
+    border-spacing: 20px 20px;
+    border: 1px solid grey;
+	list-style-type: none;
+}
+
+.menuBioRelai li {
+	display: table-cell;
+  	font-weight: bold;
+  	text-decoration: none;
+  	width: 200px;
+  	height: 60px;
+  	vertical-align: middle;
+  	text-align: center;
+  	background-color: #708c29;
+  	margin-left: 20px;
+}
+
+.menuBioRelai li.actif {
+	background-color: #508a39;
+	color: #b08a39;	
+}
+
+
+.menuBioRelai li a {
+	color: #ffffff;
+  	font-weight: bold;
+  	text-decoration: none;
+  	width: 200px;
+  	height: 60px;
+}
+
+.menuBioRelai li a:hover {
+	color: #000000;	
+}
+
+#gaucheAchats{
+	display: inline-block;
+	width: 20%;
+	background-color: #ffe25a;
+}
+
+#droiteAchats{
+	display: inline-block;
+	width: 79%;
+}
+
+
+
+.menuCategories{
+	font-size: 20px;
+	font-family: helvetica;
+	list-style-type: none;
+}
+
+
+.menuCategories li {
+  	font-weight: bold;
+  	width: 200px;
+  	height: 40px;
+  	margin-left: 20px;
+}
+
+.menuCategories li.actif {
+	color: #b08a39;	
+}
+
+
+.menuCategories li a {
+	color: #ffffff;
+  	font-weight: bold;
+  	text-decoration: none;
+  	width: 200px;
+  	height: 60px;
+}
+
+.menuCategories li a:hover {
+	color: #000000;	
+}
+
+.item{
+	display: inline-block;
+	width: 20%;
+	background-color: #ffe25a;
+	border: 1px solid black ;
+}
+
+/*
+Ameliorations simples de mise en page
+*/
+
+body {
+	margin: 0;
+	background-color: #f5f6ee;
+	color: #333333;
+	font-family: Helvetica, Arial, sans-serif;
+}
+
+#conteneurVisiteurs,
+#conteneurAdherent {
+	max-width: 1500px;
+	width: 95%;
+	height: auto;
+	min-height: 1000px;
+	background-color: #ffffff;
+	box-shadow: 0 0 18px rgba(0, 0, 0, 0.12);
+}
+
+#conteneurVisiteurs > section,
+#conteneurAdherent > section {
+	padding: 25px 40px;
+	box-sizing: border-box;
+}
+
+h1,
+h2,
+h3 {
+	color: #508a39;
+}
+
+a {
+	color: #508a39;
+	font-weight: bold;
+}
+
+a:hover {
+	color: #000000;
+}
+
+.btnConnexion li a,
+.btnDeconnexion li a,
+.menuBioRelai li,
+.producteurs .item .btnProduits {
+	border-radius: 4px;
+	box-shadow: 0 3px 8px rgba(0, 0, 0, 0.18);
+}
+
+.btnConnexion li a:hover,
+.btnDeconnexion li a:hover,
+.menuBioRelai li:hover,
+.producteurs .item .btnProduits:hover {
+	background-color: #508a39;
+	color: #ffffff;
+}
+
+.menuBioRelai ul {
+	background-color: rgba(255, 255, 255, 0.85);
+	border-radius: 4px;
+}
+
+.menuBioRelai li.actif {
+	background-color: #beb91d;
+	color: #ffffff;
+}
+
+#presentationBioRelais {
+	background-color: #f7f7e8;
+	border-left: 8px solid #708c29;
+	margin-bottom: 25px;
+}
+
+#presentationBioRelais h1 {
+	margin-top: 0;
+	font-size: 42px;
+}
+
+#presentationBioRelais p,
+#presentationBioRelais li {
+	font-size: 18px;
+	line-height: 1.5;
+}
+
+.producteurs {
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.producteurs .titreListe {
+	color: #508a39;
+	font-size: 36px;
+}
+
+.producteurs .item {
+	display: block;
+	width: auto;
+	background-color: #fff8bf;
+	border: 1px solid #d7d16b;
+	border-radius: 4px;
+	padding: 18px;
+	margin-bottom: 18px;
+	box-sizing: border-box;
+}
+
+.producteurs .item .photo img {
+	max-width: 220px;
+	border-radius: 4px;
+}
+
+.producteurs .item .texte {
+	vertical-align: top;
+}
+
+.formulaireConnexion,
+.formulaireInscription,
+#monCompte form {
+	background-color: #ffffff;
+	border: 1px solid #d7d16b;
+	border-radius: 4px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+	padding: 25px;
+	box-sizing: border-box;
+}
+
+#monCompte form {
+	max-width: 700px;
+	margin-bottom: 25px;
+}
+
+.formulaireConnexion input[type='text'],
+.formulaireConnexion input[type='password'],
+.formulaireInscription input[type='text'],
+.formulaireInscription input[type='password'],
+#monCompte input[type='text'],
+#monCompte input[type='email'],
+#monCompte input[type='password'],
+#panier input[type='number'] {
+	border: 1px solid #b8b8b8;
+	border-radius: 4px;
+	box-sizing: border-box;
+	padding: 8px 10px;
+}
+
+#monCompte input[type='text'],
+#monCompte input[type='email'],
+#monCompte input[type='password'] {
+	width: 100%;
+	height: 38px;
+	margin-top: 5px;
+}
+
+#monCompte .ligne {
+	margin-bottom: 15px;
+}
+
+input[type='submit'],
+button {
+	background-color: #beb91d;
+	border: 0;
+	border-radius: 4px;
+	color: #ffffff;
+	cursor: pointer;
+	font-weight: bold;
+	padding: 10px 18px;
+}
+
+input[type='submit']:hover,
+button:hover {
+	background-color: #708c29;
+}
+
+#panier table,
+#commandes table,
+#factures table {
+	width: 100%;
+	border-collapse: collapse;
+	background-color: #ffffff;
+}
+
+#panier th,
+#panier td,
+#commandes th,
+#commandes td,
+#factures th,
+#factures td {
+	border: 1px solid #d7d16b;
+	padding: 10px;
+	text-align: left;
+}
+
+#panier th,
+#commandes th,
+#factures th {
+	background-color: #708c29;
+	color: #ffffff;
+}
+
+#panier tr:nth-child(even),
+#commandes tr:nth-child(even),
+#factures tr:nth-child(even) {
+	background-color: #f7f7e8;
+}
+
+#gaucheAchats {
+	background-color: #fff8bf;
+	border-right: 1px solid #d7d16b;
+	box-sizing: border-box;
+	padding: 15px;
+	vertical-align: top;
+}
+
+#droiteAchats {
+	box-sizing: border-box;
+	padding-left: 20px;
+	vertical-align: top;
+}
+
+.menuCategories li a {
+	color: #508a39;
+}
+
+.listeProduits .item,
+#droiteAchats .item {
+	border-color: #d7d16b;
+	border-radius: 4px;
+	box-sizing: border-box;
+	margin: 8px;
+	padding: 10px;
+	vertical-align: top;
+}
+
+/*
+Couche visible pour les onglets, produits et tableaux
+*/
+
+header nav {
+	position: absolute;
+	right: 20px;
+	bottom: 20px;
+}
+
+ul.menuBioRelai,
+ul.btnConnexion,
+ul.btnDeconnexion {
+	display: flex;
+	gap: 10px;
+	margin: 0;
+	padding: 12px;
+	list-style-type: none;
+	background-color: rgba(255, 255, 255, 0.92);
+	border: 1px solid #d7d16b;
+	border-radius: 6px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.20);
+}
+
+ul.menuBioRelai li,
+ul.btnConnexion li,
+ul.btnDeconnexion li {
+	display: block;
+	width: auto;
+	min-width: 135px;
+	height: auto;
+	margin: 0;
+	padding: 0;
+	background-color: #708c29;
+	border-radius: 4px;
+	text-align: center;
+}
+
+ul.menuBioRelai li a,
+ul.btnConnexion li a,
+ul.btnDeconnexion li a,
+ul.menuBioRelai li.actif {
+	display: block;
+	width: auto;
+	height: auto;
+	padding: 13px 16px;
+	color: #ffffff;
+	font-size: 18px;
+	line-height: 1;
+	text-decoration: none;
+}
+
+ul.menuBioRelai li.actif {
+	background-color: #beb91d;
+	border-radius: 4px;
+}
+
+ul.menuBioRelai li:hover,
+ul.btnConnexion li:hover,
+ul.btnDeconnexion li:hover {
+	background-color: #508a39;
+}
+
+#gaucheAchats {
+	min-height: 520px;
+	padding: 20px;
+}
+
+ul.menuCategories {
+	margin: 0;
+	padding: 0;
+	list-style-type: none;
+}
+
+ul.menuCategories li {
+	width: auto;
+	height: auto;
+	margin: 0 0 8px 0;
+	padding: 0;
+	border-radius: 4px;
+	background-color: #708c29;
+}
+
+ul.menuCategories li a,
+ul.menuCategories li.actif {
+	display: block;
+	padding: 11px 12px;
+	color: #ffffff;
+	text-decoration: none;
+}
+
+ul.menuCategories li.actif {
+	background-color: #beb91d;
+	font-weight: bold;
+}
+
+ul.menuCategories li:hover {
+	background-color: #508a39;
+}
+
+.listeProduits {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 18px;
+	align-items: stretch;
+}
+
+.listeProduits .titreListe {
+	flex-basis: 100%;
+	margin-bottom: 5px;
+	color: #508a39;
+	font-size: 32px;
+	font-weight: bold;
+}
+
+.listeProduits .item {
+	display: flex;
+	flex-direction: column;
+	width: 220px;
+	min-height: 360px;
+	background-color: #fff8bf;
+	border: 1px solid #d7d16b;
+	border-radius: 6px;
+	box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+	overflow: hidden;
+}
+
+.listeProduits .item .photo {
+	width: 100%;
+	height: 150px;
+	background-color: #ffffff;
+	text-align: center;
+}
+
+.listeProduits .item .photo img {
+	max-width: 100%;
+	max-height: 150px;
+	object-fit: contain;
+}
+
+.listeProduits .item .texte {
+	width: auto;
+	padding: 12px;
+}
+
+.listeProduits .item .titre {
+	min-height: 44px;
+	color: #508a39;
+	font-size: 20px;
+	font-weight: bold;
+}
+
+.listeProduits .item .descriptif {
+	min-height: 75px;
+	font-size: 14px;
+	line-height: 1.35;
+}
+
+.listeProduits .item .prix {
+	margin-top: 10px;
+	color: #000000;
+	font-size: 18px;
+	font-weight: bold;
+}
+
+.listeProduits .item .actions {
+	margin-top: 12px;
+}
+
+.listeProduits .item .actions form {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+
+.listeProduits .item .actions input[type='number'] {
+	width: 55px !important;
+}
+
+.listeProduits .item .actions input[type='submit'] {
+	padding: 8px 10px;
+	font-size: 13px;
+}
+
+#panier,
+#commandes,
+#monCompte,
+#presentationBioRelais {
+	margin-top: 20px;
+	border-top: 5px solid #708c29;
+	background-color: #ffffff;
+}
+
+#panier table,
+#commandes table {
+	border: 0;
+	box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+#panier th,
+#commandes th {
+	background-color: #708c29;
+	color: #ffffff;
+	font-size: 16px;
+}
+
+#panier td,
+#commandes td {
+	background-color: #ffffff;
+}
+
+#panier tr:nth-child(even) td,
+#commandes tr:nth-child(even) td {
+	background-color: #f7f7e8;
+}
+
+section table {
+	width: 100%;
+	border-collapse: collapse;
+	margin: 15px 0 30px 0;
+	background-color: #ffffff;
+}
+
+section th,
+section td {
+	border: 1px solid #d7d16b;
+	padding: 8px;
+	text-align: left;
+	vertical-align: top;
+}
+
+section th {
+	background-color: #708c29;
+	color: #ffffff;
+}
+
+.formulaireGestion {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 10px;
+	margin-bottom: 25px;
+	padding: 18px;
+	border: 1px solid #d7d16b;
+	background-color: #f7f7e8;
+}
+
+.formulaireGestion textarea,
+section table textarea {
+	min-height: 70px;
+	resize: vertical;
+}
+
+.formulaireGestion input,
+.formulaireGestion select,
+.formulaireGestion textarea,
+section table input,
+section table select,
+section table textarea,
+#monCompte textarea {
+	width: 100%;
+	box-sizing: border-box;
+	padding: 7px;
+	border: 1px solid #b8b8b8;
+	border-radius: 4px;
+}
+
+/*
+Retour au style d'origine pour les onglets et le bouton connexion
+*/
+
+header nav {
+	position: static;
+	right: auto;
+	bottom: auto;
+}
+
+ul.menuBioRelai {
+	display: table;
+	position: absolute;
+	right: 10px;
+	bottom: 0;
+	gap: 0;
+	margin: 0;
+	padding: 0;
+	border-collapse: separate;
+	border-spacing: 20px 20px;
+	border: 1px solid grey;
+	border-radius: 0;
+	background-color: transparent;
+	box-shadow: none;
+	list-style-type: none;
+	font-size: 25px;
+	font-family: helvetica;
+}
+
+ul.menuBioRelai li {
+	display: table-cell;
+	width: 200px;
+	min-width: 0;
+	height: 60px;
+	margin-left: 20px;
+	padding: 0;
+	vertical-align: middle;
+	text-align: center;
+	background-color: #708c29;
+	border-radius: 0;
+	box-shadow: none;
+}
+
+ul.menuBioRelai li.actif {
+	display: table-cell;
+	width: 200px;
+	height: 60px;
+	padding: 0;
+	vertical-align: middle;
+	background-color: #508a39;
+	color: #b08a39;
+	border-radius: 0;
+}
+
+ul.menuBioRelai li a {
+	display: inline;
+	width: 200px;
+	height: 60px;
+	padding: 0;
+	color: #ffffff;
+	font-size: 25px;
+	font-weight: bold;
+	line-height: normal;
+	text-decoration: none;
+}
+
+ul.menuBioRelai li:hover {
+	background-color: #708c29;
+}
+
+ul.menuBioRelai li a:hover {
+	color: #000000;
+}
+
+ul.btnConnexion,
+ul.btnDeconnexion {
+	display: block;
+	position: absolute;
+	right: 10px;
+	bottom: 0;
+	gap: 0;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 0;
+	background-color: transparent;
+	box-shadow: none;
+	list-style-type: none;
+	font-size: 30px;
+	font-family: helvetica;
+}
+
+ul.btnConnexion li,
+ul.btnDeconnexion li {
+	display: inline-block;
+	width: auto;
+	min-width: 0;
+	height: auto;
+	margin: 0;
+	padding: 0;
+	background-color: transparent;
+	border-radius: 0;
+	box-shadow: none;
+}
+
+ul.btnConnexion li a,
+ul.btnDeconnexion li a {
+	display: table-cell;
+	width: 200px;
+	height: 60px;
+	padding: 0;
+	vertical-align: middle;
+	text-align: center;
+	background-color: #708c29;
+	color: #ffffff;
+	font-size: 30px;
+	font-weight: bold;
+	line-height: normal;
+	text-decoration: none;
+	border-radius: 0;
+	box-shadow: none;
+}
+
+ul.btnConnexion li:hover,
+ul.btnDeconnexion li:hover {
+	background-color: transparent;
+}
+
+ul.btnConnexion li a:hover,
+ul.btnDeconnexion li a:hover {
+	background-color: #708c29;
+	color: #ffffff;
+}
+

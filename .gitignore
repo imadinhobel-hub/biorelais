@@ -1,0 +1,31 @@
+# Fichiers systeme et editeurs
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Fichiers temporaires et journaux
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+logs/
+.sessions/
+
+# Dependances locales si le projet en utilise plus tard
+vendor/
+node_modules/
+
+# Fichiers de configuration locaux
+.env
+.env.local
+config.local.php
+
+# Sauvegardes generees manuellement
+*.bak
+*.backup
+*.old
